@@ -1,4 +1,0 @@
-<!doctype html><meta charset="utf-8"><script>
-const u = new URL(location.href).searchParams.get('f');
-fetch(u).then(r => r.blob()).then(b => parent.postMessage({lahrFile: b, name: u.split('/').pop()}, '*'));
-</script>
